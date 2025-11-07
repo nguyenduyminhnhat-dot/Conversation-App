@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Live Conversation",
+  "description": "A real-time voice conversation application powered by the Gemini 2.5 Native Audio (Live) API. Speak with the AI and get instant audio responses and transcriptions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
